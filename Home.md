@@ -1,3 +1,19 @@
+           Linkin Park - Crawling
+           Die Antwoord - Fatty boom boom
+           Linkin Park - Faint
+           Michael Jackson - Butterflies
+           Queen - I Want it all
+           Badger, Badger, Badger
+           Fall Out Boy - Dance Dance
+           Halsey - Colors (Audien Remix)
+           Bruno Mars - That's What I Like
+           The Trammps - Disco Inferno
+           My Chemical Romance - Helena
+           I Prevail - Lifelines
+           Lonely Island - Go Kindergarten
+           Bonnie Tyler - Holding out for a Hero
+           Kirby's Dreamland
+           30 Seconds to Mars - The Kill
            1812 Overture
            A Friend Like Me (Electro Swing)
            ABC
