@@ -1,4 +1,14 @@
+           Crab Rave (Crab hype!)
+           Paramore - CrushCrushCrush
+           Kanye West - Stronger
+           Dirty Heads - Vacation
+           Linkin Park - Bleed it out
+           Pitbull f. Ke$ha - Timber
+           No Mercy - meme song
            Linkin Park - Crawling
+           ELO - Don't Bring me down
+           Psy - New Face
+           Journey - Any Way You Want It
            Die Antwoord - Fatty boom boom
            Linkin Park - Faint
            Michael Jackson - Butterflies
