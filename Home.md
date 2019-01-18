@@ -1,3 +1,20 @@
+           Bo Burnham - Can't Handle This
+           Maroon 5 - Animals
+           Bo Burnham - Are you Happy
+           Bring Me the Horizon - Medicine
+           Ariana Grande - thank u, next
+           Bo Burnham - Kill Yourself
+           Bo Burnham - Repeat Stuff
+           Fastball - The Way
+           Huey Lewis and the News - The power of love
+           Kyle's Mom's a Bitch
+           Twisted Sister - We're Not Gonna Take It
+           B.E.R. - The Night begins to shine (super boring)
+           Nightwish - Last Ride of the Day
+           My Chemical Romance - Mama
+           3OH3! - DONTTRUSTME
+           Footloose - Footloose?
+           Katy Perry - Teenage Dream
            Crab Rave (Crab hype!)
            Paramore - CrushCrushCrush
            Kanye West - Stronger
