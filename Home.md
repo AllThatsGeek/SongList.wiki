@@ -1,3 +1,68 @@
+(Newest songs will be on top of this list)
+           Queen - Somebody to Love
+           Taylor Swift v NIN - Shake it Off/The Perfect Drug (mashup)
+           They Might Be Giants - Istanbul
+           Beastie Boys - Sabotage
+           Vigiland - Shots and Squats
+           South Park - Uncle Fucker
+           Dethklok - Awaken
+           21 Pilots - Car Radio
+           Meatloaf - I'd Do Anything For Love (But I Won't Do That)
+           Foo Fighters - Learn to Fly
+           Andrew WK - Ready to Die
+           Paramore - That's What You Get
+           Devo - Whip It
+           Babymetal - Ijime,Dame,Zettai
+           Fall Out Boy - My song knows what you did in the dark
+           Babymetal - Road of Resistance
+           Blur - Song 2
+           MSI - Fuck Machine
+           Doom (2016) - Theme
+           Paul Simon - You Can Call Me Al
+           Tina Turner - Better Be Good to Me
+           Prince - When Doves Cry
+           Rise Against - Paper Wings
+           Linkin Park - Castle of Glass
+           Lonely Island - Fuck Off
+           Kai Tengata - Ru Ana Te Whenua
+           Jamiroquai - Virtual Insanity
+           Dance Dance Revolution - Theme Remix
+           Burning Heat! (3 Option Mix) (DDR)
+           Cow Girl (DDR)
+           Candy (DDR)
+           Midnite Blaze (DDR)
+           Rhythm and Police (K.O.G G3 Mix) (DDR)
+           Cowboy Bebop OST - Tank!
+           Devildriver - Sail
+           Black Veil Brides - Wake Up
+           Goldfinger - Superman
+           Junior Senior - Move your feet
+           Yatta!
+           Katy Perry - I Kissed a Girl
+           Alladin - A Whole New World
+           Atreyu - When Two are One
+           Apocalyptica - Hall of the Mountain King
+           Frankie Goes to Hollywood - Relax
+           Spin Doctor - Two Princes
+           Rammstein - Feuer Frei!
+           The Devil Went Down to Georgia
+           Tom Jones - She's a Lady
+           Daft Punk - Something About Us
+           Lady Gaga - Just Dance
+           Ariana Grande, Jessie J, Nicki Minaj - Bang Bang
+           The Ultimate Showdown of Ultimate Destiny
+           Scatman John - Scatman
+           Mighty Morphin' Power Rangers Theme
+           MC Hammer - Can't Touch This
+           Fatboyslim - The Rockafeller Skank
+           Corona - Rhythm of the Night
+           Killswitch Engage - My Curse
+           Baby Shark - Doo Doo DooDooDooDoo
+           Daft Punk - Aerodynamic
+           Post Malone - Better Now
+           Post Malone - Rock Star
+           Huey Lewis and the News - The Power of Love
+           The Eagles - Hotel California           
            Salt 'N' Pepper - Push It
            Bo Burnham - Can't Handle This
            Maroon 5 - Animals
